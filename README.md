@@ -55,15 +55,10 @@ I separated customer segments both numerically and visually to monitor the campa
 
 ---
 
-## 📊 Dashboard Visuals
+## 📊 Dashboard Visual View
 
-> 💡 **Tip:** Upload your dashboard screenshots into your GitHub repository and replace the placeholder URLs below with your actual image paths to display them live.
-
-### 🖼️ Marketing Performance Overview
-![Marketing Dashboard Screen 1](https://github.com/abdelrahmanabdulaty010644-sys/Social-Media-Performance-Dashbord/blob/main/Screenshot%202026-06-18%20161311.png)
-
-### 🖼️ Customer Behavior & Funnel Analysis
-![Marketing Dashboard Screen 2](https://github.com/abdelrahmanabdulaty010644-sys/phone_Analysis/blob/main/Screenshot%202026-06-18%20153614.png)
+### 🖼️ Marketing Analytics Dashboard
+![Marketing Analytics Dashboard](https://raw.githubusercontent.com/abdelrahmanabdulaty010644-sys/marketing/main/Screenshot%202026-05-13%20122244.png)
 
 ---
 
